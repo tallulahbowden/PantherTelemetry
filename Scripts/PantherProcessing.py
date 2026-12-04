@@ -94,11 +94,11 @@ len(panther_sorted_area)
 panther_sorted_area.sort_values('DATE_TIME_FIXED').groupby('CATNUMBER').plot(x = 'UTM83EAST', y = 'UTM83NORTH', marker = 'o', title = "Tester", legend = False)
 
 # %%
-# 3. Separate dataframes based on construction period timeframes. maybe do this after making geodataframe.
-
-# 1. Find other area to act as control and fix bounding box.
+# 1. Find Fakahatchee area to act as control and fix bounding box. areas should be the same. split into two dataframes, one for each area.
 
 # 2. Make pandas dataframes into geodataframes. convert to crs that can calculate area
+
+# 3. Separate geodataframe based on construction period timeframes. maybe do this after making geodataframe.
 
 # 4. Calculate area for each region for each time period (pre, and different during construction periods).
 
